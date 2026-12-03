@@ -1,0 +1,17 @@
+name: Banned APIs
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  banned-api:
+    name: Banned API check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check runtime C# for APIs Coding.md bans
+        run: bash .github/banned-api-check.sh

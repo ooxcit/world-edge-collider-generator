@@ -1,0 +1,3 @@
+# Allowed hits for .github/banned-api-check.sh (rules: Coding.md, Performance and General).
+# One per line: `path/to/File.cs: API  # reason`. Matched by file + API, not line number.
+# `TODO: violation, fix later` marks a known violation to fix; remove the line once it is fixed.
