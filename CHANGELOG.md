@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 - Upcoming features will be listed here.
 
+## [0.3.0] - 2026-12-03
+
+### Changed
+
+- **Breaking:** `WorldEdgeGeneratedCollider` is internal (the generator adds it; it was never meant to be added by hand). Only what games are meant to use stays public.
+
 ## [0.2.2] - 2026-11-27
 
 ### Fixed

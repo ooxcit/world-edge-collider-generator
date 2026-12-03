@@ -8,7 +8,7 @@ namespace Oox.WorldEdgeColliderGenerator
     /// </summary>
     [AddComponentMenu("")]
     [DisallowMultipleComponent]
-    public class WorldEdgeGeneratedCollider : MonoBehaviour
+    internal class WorldEdgeGeneratedCollider : MonoBehaviour
     {
     }
 }
